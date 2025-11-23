@@ -1,0 +1,123 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+* {
+    box-sizing: border-box;
+}
+body {
+    padding: 20px;
+    margin: 0;
+    background: hsl(217, 54%, 11%);
+    height: 100vh;
+  font-family: "Outfit", sans-serif;
+}
+.wrapper {
+    max-width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    flex-direction: column;
+}
+.inner-wrapper {
+    max-width: 300px;
+    margin: 0 auto;
+    border-radius: 15px;
+    padding: 20px 20px 10px;
+    background: hsl(216, 50%, 16%);
+}
+.top {
+    width: 100%;
+    border-radius: 10px;
+    position: relative;
+}
+.top:hover .cover {
+    opacity: 1;
+    background: rgba(0, 255, 247, 0.5);
+}
+.top img {
+    width: 100%;
+    border-radius: 10px;
+}
+.cover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: hsl(178, 100%, 50%);
+    border-radius: 10px;
+    opacity: 0;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.cover img {
+    width: 40px;
+}
+.bottom {
+    padding: 20px 0 0;
+}
+h1 {
+    font-size: 20px;
+    color: white;
+    margin: 0;
+    font-weight: 500;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+h1:hover {
+    color:hsl(178, 100%, 50%);
+}
+p {
+    margin: 15px 0 20px;
+    line-height: 1.5;
+    font-size: 15px;
+    color: hsl(215, 51%, 70%);
+}
+.price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+}
+.price div {
+    color: hsl(178, 100%, 50%);
+    display: flex;
+    align-items: center;
+    font-weight: 600;
+}
+.price div img {
+    margin-right: 7px;
+    width: 10px;
+}
+.price span {
+    color: hsl(215, 51%, 70%);
+    margin: 0;
+}
+.profile {
+    display: flex;
+    align-items: center;
+    border-top: 1px solid hsl(215, 32%, 27%);
+    margin-top: 25px;
+    padding: 15px 0;
+}
+.profile img {
+    width: 30px;
+    border: 1px solid white;
+    border-radius: 100%;
+    margin-right: 15px;
+}
+.profile p {
+    margin: 0;
+    font-size: 14px;
+}
+.profile span {
+    color: white;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+.profile span:hover {
+    color:hsl(178, 100%, 50%);
+}
